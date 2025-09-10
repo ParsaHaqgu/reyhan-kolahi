@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/homeFragment">
+
+    <!-- Home fragment (trip list) -->
+    <fragment
+        android:id="@+id/homeFragment"
+        android:name="com.app.minivac.ui.fragments.HomeFragment"
+        android:label="خانه">
+     </fragment>
+
+    <!-- Profile fragment -->
+    <fragment
+        android:id="@+id/profileFragment"
+        android:name="com.app.minivac.ui.fragments.ProfileFragment"
+        android:label="پروفایل">
+    </fragment>
+
+    <!-- Back button -->
+    <fragment
+        android:id="@+id/backButtonToHome"
+        android:name="com.app.minivac.ui.fragments.HomeFragment"
+        android:label="برگشت">
+     </fragment>
+
+    <fragment
+        android:id="@+id/newTripFragment"
+        android:name="com.app.minivac.ui.fragments.NewTripFragment"
+        android:label="افزودن سفر" />
+
+    <fragment
+        android:id="@+id/tripDetailsFragment"
+        android:name="com.app.minivac.ui.fragments.TripDetailsFragment"
+        android:label="جزییات سفر" />
+
+</navigation>
