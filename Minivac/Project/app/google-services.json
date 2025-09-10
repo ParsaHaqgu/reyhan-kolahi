@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1018850265020",
+    "project_id": "mini-vac",
+    "storage_bucket": "mini-vac.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1018850265020:android:8a0d96dac1cd6aa59d8db9",
+        "android_client_info": {
+          "package_name": "com.app.minivac"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBCr9dmMEtICzJyhyStrIuG5WtKhNhMDWg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
